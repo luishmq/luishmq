@@ -21,6 +21,7 @@ My name is Luis and my main objective is to develop analyses and predictions usi
 <div style="display: flex; gap: 10px;">
   <img title="AWS Certified AI Practitioner" height="150" src="aws_ia.png">
   <img title="AWS Certified Generative AI Developer - Professional Early Adopter" height="150" src="aws-certified-generative-ai-developer-professional-.png">
+  <img title="AWS Certified Machine Learning Engineer - Associate" height="150" src="aws-certified-machine-learning-engineer-associate.png">
 </div>
 
 ## Main projects and Portfolio:
